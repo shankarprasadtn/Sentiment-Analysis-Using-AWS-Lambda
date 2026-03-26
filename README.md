@@ -29,5 +29,3 @@ Returns sentiment (POSITIVE / NEGATIVE / NEUTRAL / MIXED).
 - Output result
 
 <img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/ade0fade-fc39-4a2a-aab2-2b3672f6a901" />
-
-- CloudWatch logs
